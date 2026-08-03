@@ -6,8 +6,8 @@ import {
   Repeat,
   ShieldHalf,
   Bot,
-  Coins,
-  Globe2,
+  Sparkles,
+  Cpu,
   BrainCircuit,
 } from "lucide-react";
 import { motion } from "framer-motion";
@@ -19,8 +19,8 @@ const categories = [
   { icon: Repeat, name: "Options & Derivatives", courses: 28, color: "from-[#6366F1] to-[#38BDF8]" },
   { icon: ShieldHalf, name: "Risk Management", courses: 19, color: "from-[#FBBF24] to-[#FB7185]" },
   { icon: Bot, name: "Algorithmic Trading", courses: 22, color: "from-[#A78BFA] to-[#6366F1]" },
-  { icon: Coins, name: "Crypto Markets", courses: 31, color: "from-[#FB923C] to-[#FBBF24]" },
-  { icon: Globe2, name: "Forex & Macro", courses: 17, color: "from-[#38BDF8] to-[#00C896]" },
+  { icon: Sparkles, name: "AI Trading Tools", courses: 26, color: "from-[#FB923C] to-[#FBBF24]" },
+  { icon: Cpu, name: "AI & Machine Learning", courses: 20, color: "from-[#38BDF8] to-[#00C896]" },
   { icon: LineChart, name: "Portfolio Strategy", courses: 24, color: "from-[#FB7185] to-[#A78BFA]" },
   { icon: BrainCircuit, name: "Trading Psychology", courses: 15, color: "from-[#00C896] to-[#FBBF24]" },
 ];
@@ -32,7 +32,7 @@ export function Categories() {
         <SectionHeading
           eyebrow="Explore by category"
           title="Every market. Every strategy. One platform."
-          description="Whether you trade equities, options, or crypto — build a structured curriculum around exactly what you need next."
+          description="Whether you trade equities, options, or build AI-powered strategies — build a structured curriculum around exactly what you need next."
         />
 
         <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
